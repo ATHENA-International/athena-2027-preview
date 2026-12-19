@@ -3614,6 +3614,24 @@
         main section.section-trusted { padding-top: 56px !important; padding-bottom: 56px !important; }
         main section.story { padding-top: 56px !important; padding-bottom: 56px !important; }
       }
+
+      /* (2026-12-18) premiações em duas colunas */
+      .awards2 .aw-head { max-width: none !important; }
+      .awards2 .aw-head h2 .sig-l { display: inline !important; }
+      .awards2 .aw-head .body { max-width: none !important; font-size: 1.12rem; line-height: 1.7; }
+      .awards2 .aw-cols { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: clamp(28px, 4vw, 56px) !important; align-items: stretch; }
+      .awards2 .aw-cols .aw-row { display: flex !important; flex-direction: column; gap: 0 !important; grid-template-columns: none !important;
+        background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(214, 186, 128, 0.35); }
+      .awards2 .aw-cols .aw-row .aw-art { order: 0 !important; position: relative; width: 100%; max-width: none !important; margin: 0 !important; padding: 0 !important; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 0 !important; clip-path: none !important; background: none !important; }
+      .awards2 .aw-cols .aw-row .aw-art::before, .awards2 .aw-cols .aw-row .aw-art::after { display: none !important; }
+      .awards2 .aw-cols .aw-row .aw-art img { position: absolute; inset: 0; width: 100% !important; height: 100% !important; object-fit: cover !important; border-radius: 0 !important; box-shadow: none !important; transform: none !important; }
+      .awards2 .aw-cols .aw-row .aw-art.aw-cut img { object-fit: contain !important; object-position: 50% 100% !important; top: 7% !important; height: 93% !important; }
+      .awards2 .aw-cols .aw-row .aw-art.aw-frame img { object-position: 45% 50% !important; }
+      .awards2 .aw-cols .aw-copy { display: flex; flex-direction: column; flex: 1; padding: clamp(22px, 2.6vw, 32px) !important; max-width: none !important; }
+      .awards2 .aw-cols .sig-ctas { margin-top: auto !important; padding-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+      .awards2 .aw-cols .sig-ctas { flex-direction: column; }
+      .awards2 .aw-cols .sig-ctas .btn { width: 100%; white-space: nowrap; text-align: center; justify-content: center; margin: 0 !important; }
+      @media (max-width: 860px) { .awards2 .aw-cols { grid-template-columns: 1fr !important; } }
 </style>
 </head>
   <body><div style="position:relative;z-index:9999;background:#FF8200;color:#0C2E40;font:700 12px/1.6 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:4px 8px">UAT preview, not the live site. Pending approval.</div>
@@ -4212,9 +4230,9 @@
           <p class="body">The ATHENA Awards Celebration honors the women and organizations moving their communities forward, on a global stage. It's the heart of ATHENA 2027.</p>
           <p class="sig-when"><span>Saturday, January 30, 2027</span> <i>&middot;</i> <span>9:45 AM PT</span></p>
         </div>
-        <div class="aw-rows">
+        <div class="aw-rows aw-cols">
           <article class="aw-row">
-            <div class="aw-art aw-cut"><span class="aw-arch" aria-hidden="true"></span><span class="aw-tri-f" aria-hidden="true"></span><span class="aw-tri-o" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-B-assets/Heros/Ruthie-Book.webp" alt="Dr. Ruthie Bolton with her book" width="2048" height="2048"></div>
+            <div class="aw-art aw-cut"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-B-assets/Heros/Ruthie-Book.webp" alt="Dr. Ruthie Bolton with her book" width="2048" height="2048"></div>
             <div class="aw-copy">
               <p class="sig-label">ATHENA Global Award</p>
               <h3 class="aw-name">Dr. Ruthie Bolton</h3>
@@ -4224,7 +4242,7 @@
             </div>
           </article>
           <article class="aw-row aw-rev">
-            <div class="aw-art aw-frame"><span class="aw-arch" aria-hidden="true"></span><span class="aw-tri-f" aria-hidden="true"></span><span class="aw-tri-o" aria-hidden="true"></span><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/girls-inc/girls-inc-group.webp" alt="A group of smiling Girls Inc. girls in red shirts with their arms around each other" width="995" height="580"></div>
+            <div class="aw-art aw-frame"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/girls-inc/girls-inc-group.webp" alt="A group of smiling Girls Inc. girls in red shirts with their arms around each other" width="995" height="580"></div>
             <div class="aw-copy">
               <p class="sig-label">2027 National Pantheon Award</p>
               <h3 class="aw-name">Girls Inc.</h3>
