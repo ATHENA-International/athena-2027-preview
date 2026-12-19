@@ -3651,6 +3651,13 @@
         .fit .swipe-dots, .takeaways .swipe-dots, .speakers .swipe-dots { color: #A4853E; }
         .pillars-band .swipe-dots { color: #D6BA80; }
       }
+
+      .venue-gallery .venue-tiles { display: none; }
+      @media (max-width: 760px) {
+        .venue-gallery > img { display: none !important; }
+        .venue-gallery .venue-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+        .venue-gallery .venue-tiles img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 2px; }
+      }
 </style>
 </head>
   <body><div style="position:relative;z-index:9999;background:#FF8200;color:#0C2E40;font:700 12px/1.6 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:4px 8px">UAT preview, not the live site. Pending approval.</div>
@@ -4317,7 +4324,7 @@
             width="1600"
             height="273"
           />
-        </div>
+        <div class="venue-tiles"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/universal-studios.webp" alt="Universal Studios Hollywood" width="270" height="270"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/citywalk.webp" alt="Universal CityWalk at night" width="270" height="270"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/disneyland.webp" alt="Disneyland" width="270" height="270"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/california-adventure.webp" alt="Disney California Adventure" width="270" height="270"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/griffith-observatory.webp" alt="Griffith Observatory above Los Angeles" width="270" height="270"><img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/venue/santa-monica-pier.webp" alt="Santa Monica Pier" width="270" height="270"></div></div>
       </div>
     </section>
 
