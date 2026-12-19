@@ -3658,6 +3658,19 @@
         .venue-gallery .venue-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
         .venue-gallery .venue-tiles img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; display: block; border-radius: 2px; }
       }
+
+      /* (2026-12-19) patrocinadores parados */
+      .sponsors .trusted-logos-track.sp-static { animation: none !important; transform: none !important; width: 100% !important; display: block; }
+      .sponsors .trusted-logos-row { overflow: visible !important; }
+      .sponsors .sp-static .trusted-logos { display: flex !important; flex-wrap: wrap; justify-content: center; align-items: center; gap: 28px 44px; max-width: 1100px; margin: 0 auto; padding: 0 !important; width: 100% !important; }
+      .sponsors .sp-static .trusted-logo { margin: 0 !important; }
+      .sponsors .sponsors-subline { margin-top: 40px !important; }
+      @media (max-width: 760px) {
+        .sponsors .sp-static .trusted-logos { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scroll-snap-type: x mandatory; gap: 28px; padding: 8px 20px 6px !important; scrollbar-width: none; }
+        .sponsors .sp-static .trusted-logos::-webkit-scrollbar { display: none; }
+        .sponsors .sp-static .trusted-logo { flex: 0 0 auto; scroll-snap-align: center; }
+        .sponsors .swipe-dots { color: #A4853E; }
+      }
 </style>
 </head>
   <body><div style="position:relative;z-index:9999;background:#FF8200;color:#0C2E40;font:700 12px/1.6 Poppins,Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-align:center;padding:4px 8px">UAT preview, not the live site. Pending approval.</div>
@@ -4490,7 +4503,7 @@
         </div>
         <div class="trusted-logos-wrap" aria-label="Conference sponsors">
           <div class="trusted-logos-row">
-            <div class="trusted-logos-track" style="animation-duration: 35s">
+            <div class="trusted-logos-track sp-static">
               <div class="trusted-logos">
                 <img loading="lazy" decoding="async"
                   src="/athena-2027-preview/assets/conference-2027/index-B-assets/logos/logo-america-first.svg"
@@ -4526,43 +4539,8 @@
                 <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/subaru-of-ontario.webp" alt="Subaru of Ontario" class="trusted-logo trusted-logo--subaru" width="1200" height="233" />
                 <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/onyx.webp" alt="Onyx" class="trusted-logo trusted-logo--onyx" width="1200" height="244" />
                 <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/luasol-collective.svg" alt="LUASOL Collective" class="trusted-logo trusted-logo--luasol" width="1432" height="77" />
-              </div>
-              <div class="trusted-logos" aria-hidden="true">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/logos/logo-america-first.svg"
-                  alt=""
-                  class="trusted-logo trusted-logo--large"
-                / width="434" height="141">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/sponsors/Buchanan.webp"
-                  alt=""
-                  class="trusted-logo trusted-logo--buchanan"
-                / width="350" height="175">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/sponsors/TechSmith.webp"
-                  alt=""
-                  class="trusted-logo"
-                / width="1200" height="630">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/sponsors/University-of-Michigan-Health.svg"
-                  alt=""
-                  class="trusted-logo trusted-logo--michigan"
-                / width="453.286" height="38" width="453.286" height="38">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/sponsors/sublime.webp"
-                  alt=""
-                  class="trusted-logo"
-                / width="408" height="120">
-                <img loading="lazy" decoding="async"
-                  src="/athena-2027-preview/assets/conference-2027/index-B-assets/sponsors/predictive-index.svg"
-                  alt=""
-                  class="trusted-logo"
-                / width="1600" height="900">
-                <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/subaru-of-dayton.webp" alt="" class="trusted-logo trusted-logo--subaru" width="1200" height="233" />
-                <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/subaru-of-ontario.webp" alt="" class="trusted-logo trusted-logo--subaru" width="1200" height="233" />
-                <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/onyx.webp" alt="" class="trusted-logo trusted-logo--onyx" width="1200" height="244" />
-                <img loading="lazy" decoding="async" src="/athena-2027-preview/assets/conference-2027/index-C-assets/sponsors/luasol-collective.svg" alt="" class="trusted-logo trusted-logo--luasol" width="1432" height="77" />
-              </div>
+              </div><div class="swipe-dots" aria-hidden="true"></div>
+              
             </div>
           </div>
           <p class="sponsors-subline">
@@ -4570,8 +4548,7 @@
             a mission-driven, influential leadership community.
           </p>
         </div>
-        <div class="motion-row"><button type="button" class="testi-arrow motion-toggle" aria-pressed="false" aria-label="Pause motion" title="Pause motion"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><rect x="6" y="5" width="4" height="14" fill="currentColor"/><rect x="14" y="5" width="4" height="14" fill="currentColor"/></svg></button></div>
-      </div>
+        </div>
     </section>
 
     <section class="final">
@@ -5228,7 +5205,7 @@ new IntersectionObserver(function(e){bar.classList.toggle('is-on',!e[0].isInters
 
     <script>
       (function () {
-        var SEL = [".fit .fit-grid", ".takeaways .wa-cards", ".speakers .spk-keynotes", ".pillars-band .pillars"];
+        var SEL = [".fit .fit-grid", ".takeaways .wa-cards", ".speakers .spk-keynotes", ".pillars-band .pillars", ".sponsors .sp-static .trusted-logos"];
         SEL.forEach(function (sel) {
           var row = document.querySelector(sel); if (!row) return;
           var dots = row.nextElementSibling; if (!dots || !dots.classList.contains("swipe-dots")) return;
